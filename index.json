@@ -19,8 +19,8 @@
     {
       "pluginId": "org.wizestream.plugin.dailymotion",
       "name": "Dailymotion",
-      "versionCode": 1,
-      "versionName": "1.0.0",
+      "versionCode": 3,
+      "versionName": "1.0.2",
       "host": "wizestream",
       "apiVersion": "2.0",
       "author": "WizeStream contributors",
@@ -28,9 +28,9 @@
       "minHostVersionCode": 1052000,
       "minAndroidSdk": 24,
       "requiredCapabilities": [],
-      "package": "https://github.com/wizdom13/Dailymotion-WizeStream-Plugin/releases/download/repo/dailymotion-wizestream-plugin-1.ppp",
-      "sha256": "100400354ebfa9f9c99ed5775f8202fe2c4b3360652d87fdd8a4e83be3dc9373",
-      "signature": "uNbRQRIBXmWJrOklaRuJj1Qcci3Vu3dRUaE/KPUcn2yRnlxWreBV3O0MYPMdbY1/NKpDYZOXeU7P4planIhfCw==",
+      "package": "https://github.com/wizdom13/Dailymotion-WizeStream-Plugin/releases/download/repo/dailymotion-wizestream-plugin-3.ppp",
+      "sha256": "263548b96c0ddf090e4e72e05ea0a08f8b7d36e0224028caf0779404651469e5",
+      "signature": "AM9XsMDHysl4ZQiDEAD2e40FWgk5bBm3cKGaLpFAkGWSbwAtnKd46vF6tZq8YCAQgWGpCICWwdkJPXFk+v4SBA==",
       "publicKey": "rAD5S40Ep8ib4+AMVxwlR+uxjRzP8FqncRZOt1oftDc=",
       "nsfw": false
     },
