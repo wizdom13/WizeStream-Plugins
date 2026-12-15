@@ -19,8 +19,8 @@
     {
       "pluginId": "org.wizestream.plugin.dailymotion",
       "name": "Dailymotion",
-      "versionCode": 4,
-      "versionName": "1.1.0",
+      "versionCode": 5,
+      "versionName": "1.2.0",
       "host": "wizestream",
       "apiVersion": "2.0",
       "author": "WizeStream contributors",
@@ -30,10 +30,32 @@
       "requiredCapabilities": [
         "kiosk-filters"
       ],
-      "package": "https://github.com/wizdom13/Dailymotion-WizeStream-Plugin/releases/download/repo/dailymotion-wizestream-plugin-4.ppp",
-      "sha256": "6f581c7e634dd1fedaab117a92a19ecbda3120ac2721113dd29c07be04b74201",
-      "signature": "wdwv3jPhs3CK3XXVC+AvvtfFPJzot4ZqxQ53xg5qXf3bYnngkWWPeHEoIq9pesiqN6HijMacsLxe0ejebo+NCQ==",
+      "package": "https://github.com/wizdom13/Dailymotion-WizeStream-Plugin/releases/download/repo/dailymotion-wizestream-plugin-5.ppp",
+      "sha256": "b20aa5995dddca5ae915c735e77cdda739c798b8c626d8cf8821f1eb87765fbe",
+      "signature": "BNS5XvJh+jGjeXQiyfq3Zk3VbSyJyoQ8/HQciERx+hJC9tvbe71tVS0prD1P/5cx59LZP4H0k+MhsP0KjiXzBQ==",
       "publicKey": "rAD5S40Ep8ib4+AMVxwlR+uxjRzP8FqncRZOt1oftDc=",
+      "nsfw": false
+    },
+    {
+      "pluginId": "org.wizestream.plugin.internetarchive",
+      "name": "Internet Archive",
+      "versionCode": 5,
+      "versionName": "1.3.0",
+      "host": "wizestream",
+      "apiVersion": "2.0",
+      "author": "WizeStream contributors",
+      "description": "Discover, search and play public Internet Archive audio and video items with individual track selection.",
+      "minHostVersionCode": 1063000,
+      "minAndroidSdk": 24,
+      "requiredCapabilities": [
+        "mixed-item-kiosks",
+        "kiosk-filters",
+        "tag-catalog"
+      ],
+      "package": "https://github.com/wizdom13/InternetArchive-WizeStream-Plugin/releases/download/repo/internetarchive-wizestream-5.ppp",
+      "sha256": "c04b7a74003adb888af7ae355b95588a95f929c41e249bc91195e83bf30c4356",
+      "signature": "0XCCKCKzGSvvDhN61nBZpNW5f2oZQeppUBCDdpROw+uVatYoywC+2a4FPxKWz/iR996Rb7b/9JWpwAqjJGEnDg==",
+      "publicKey": "7RiNDCMlGPXS9NnFT5adg43FAQdu441RcTMMKTarADY=",
       "nsfw": false
     },
     {

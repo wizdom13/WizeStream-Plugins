@@ -51,8 +51,11 @@ the [WizeStream plugin guide](https://github.com/wizdom13/WizeStream/blob/pipe/d
 [`index.json`](index.json) is the authoritative list of package versions, download
 URLs and signatures. The app checks package compatibility before installation.
 
-The native plugins require **Android 7 / API 24 or newer**. Dailymotion requires
-**WizeStream 1.52.0 or newer**, and Internet Archive requires **1.52.2 or newer**.
+The native plugins require **Android 7 / API 24 or newer** and a WizeStream host
+with version code at least `1063000` (1.63.0) and the entry's required capabilities.
+Internet Archive 1.3.0 requires `tag-catalog`; the signed 1.2.0 entry remains available
+for compatible hosts without that capability. WizeStream selects the highest
+compatible version for the same plugin identity and publisher key.
 
 ## Contribute or update a plugin
 
